@@ -1,0 +1,105 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #f093fb, #f5576c);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+.week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  padding: 20px;
+}
+
+.day {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.day:hover, .day.active {
+  background: #ff758c;
+  color: white;
+  transform: scale(1.05);
+}
+
+.task-section {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+#task-input, #task-date {
+  padding: 10px;
+  margin: 5px;
+  border: 2px solid #ff758c;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 15px;
+  background: #ff758c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff4b5c;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #fbeaff;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.done {
+  text-decoration: line-through;
+  background: #d4edda;
+}
+
+#planner {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+
+#planner div {
+  flex: 1;
+  margin: 5px;
+  background: #ffe4f3;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.all-tasks {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+}

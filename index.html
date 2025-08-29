@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Planner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🌈 Weekly To-Do Planner</h1>
+    <p>Stay productive, one week at a time!</p>
+  </header>
+
+  <!-- Weekly Calendar -->
+  <section class="week">
+    <div class="day" data-day="Monday">Monday</div>
+    <div class="day" data-day="Tuesday">Tuesday</div>
+    <div class="day" data-day="Wednesday">Wednesday</div>
+    <div class="day" data-day="Thursday">Thursday</div>
+    <div class="day" data-day="Friday">Friday</div>
+    <div class="day" data-day="Saturday">Saturday</div>
+    <div class="day" data-day="Sunday">Sunday</div>
+  </section>
+
+  <!-- Task Manager -->
+  <section class="task-section">
+    <h2 id="selected-day">Select a day</h2>
+    <input type="text" id="task-input" placeholder="Enter new task">
+    <input type="date" id="task-date">
+    <button onclick="addTask()">➕ Add Task</button>
+
+    <h3>Tasks</h3>
+    <ul id="task-list"></ul>
+
+    <h3>Daily Planner</h3>
+    <div id="planner">
+      <div>
+        <h4>🌅 Morning</h4>
+        <ul id="morning"></ul>
+      </div>
+      <div>
+        <h4>☀️ Afternoon</h4>
+        <ul id="afternoon"></ul>
+      </div>
+      <div>
+        <h4>🌙 Evening</h4>
+        <ul id="evening"></ul>
+      </div>
+    </div>
+
+    <div class="progress">
+      <p id="progress-text">Progress: 0/0</p>
+    </div>
+  </section>
+
+  <!-- All Tasks -->
+  <section class="all-tasks">
+    <h2>📋 All Weekly Tasks</h2>
+    <ul id="all-tasks-list"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
